@@ -21,7 +21,7 @@
 <!-- ======================= ABOUT ======================= -->
 ## About Me
 
-- 👀 &nbsp;Software Developer at **Upstream Impact**
+- 👀 &nbsp;Software Engineer
 - 🌱 &nbsp;We build groundbreaking applications that help **fight hunger in America**
 - 💚 &nbsp;I care about writing code that makes a real-world dent in a real-world problem
 - 📫 &nbsp;Reach me at **salamackm@gmail.com**
